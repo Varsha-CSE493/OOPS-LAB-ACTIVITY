@@ -65,8 +65,8 @@ public class RaceSimulation {
        
         System.out.println("~~~~~~~~~~~~~~~~~~~~~");
        ;   
-	System.out.println("Name:V.Sasidharan "); 
-    System.out.println("Reg.no:2117250020390"); 
+	System.out.println("Name:M.Varsha "); 
+    System.out.println("Reg.no:2117250020493"); 
 
         System.out.println("~~~~~~~~~~~~~~~~~~~~~");
         System.out.println("Runner B finished!");
