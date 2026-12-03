@@ -32,8 +32,8 @@ public class FibEx {
         }
 
         System.out.println("\n~~~~~~~~~~~~~~~~~~~~~~~~~~");
-        System.out.println("Name: S.VIGNESH");
-        System.out.println("Reg. no: 2117250020508");
+        System.out.println("Name: M.VARSHA");
+        System.out.println("Reg. no: 2117250020493");
         System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~");
         obj.close();
     }
