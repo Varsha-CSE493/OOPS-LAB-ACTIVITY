@@ -73,11 +73,10 @@ public class PrimeEx {
             System.out.println(
                 "Invalid input! Please enter a valid integer."
             );
-        }
-        System.out.print ("\n~~~~~~~~~~~~~~~~~~~~~\n");
-	    System.out.print ("NAME:YOGASH ELUMALAI \n");
-	    System.out.print ("REG.NO:2117250020525\n");
-	    System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
+        }System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
+	     System.out.print ("NAME:M.Varsha \n");
+	     System.out.print ("REG.NO:2117250020493\n");
+	     System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
 	}
 
 }
