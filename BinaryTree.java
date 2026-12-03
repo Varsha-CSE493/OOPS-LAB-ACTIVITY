@@ -59,8 +59,8 @@ public class BinaryTree<T> {
 
 
             System.out.println("\n~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
-        System.out.println("Name:Vijaya Sankar.V "); 
-        System.out.println("Reg.no:2117250020510"); 
+        System.out.println("Name:M.Varsha "); 
+        System.out.println("Reg.no:2117250020493"); 
         System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
     }
 }
