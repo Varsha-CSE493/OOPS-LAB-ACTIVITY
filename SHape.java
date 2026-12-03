@@ -30,9 +30,10 @@ public class Main {
         c.calculateArea(50);
         r.calculateArea(25, 10);
 
-        System.out.println("----------------------------");
-        System.out.println("Name: YOGADHARSHINI S");
-        System.out.println("Reg. no: 2117250020524");
-        System.out.println("----------------------------");
+        System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
+	     System.out.print ("NAME:M.Varsha \n");
+	     System.out.print ("REG.NO:2117250020493\n");
+	     System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
+	}
     }
 }
