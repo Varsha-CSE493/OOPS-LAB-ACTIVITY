@@ -64,12 +64,10 @@ public class expmain {
         sc.close();
 
 
-
-       System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
-       System.out.println("Name:J.VIJAY "); 
-       System.out.println("Reg.no:2117250020511"); 
-
-        System.out.println("~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~");
-        
+System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
+	     System.out.print ("NAME:M.Varsha \n");
+	     System.out.print ("REG.NO:2117250020493\n");
+	     System.out.print ("~~~~~~~~~~~~~~~~~~~~~\n");
+	}
     }
 }
